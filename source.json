@@ -49,6 +49,38 @@
           "minOSVersion": "26.0"
         }
       ]
+    },
+    {
+      "name": "Coda",
+      "bundleIdentifier": "wow.caicai.coda",
+      "developerName": "Wow-CaiCai",
+      "localizedDescription": "Coda 音乐播放器",
+      "versions": [
+        {
+          "version": "0.1.7",
+          "buildVersion": "102",
+          "date": "2026-12-15",
+          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa",
+          "size": 11253583,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Erosion",
+      "bundleIdentifier": "com.jbdotparty.Erosion",
+      "developerName": "Kianuni",
+      "localizedDescription": "Erosion 国行 Apple 智能工具箱",
+      "versions": [
+        {
+          "version": "1.0.10",
+          "buildVersion": "35",
+          "date": "2026-12-15",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.10/Erosion_v1.0.10_Bilingual.ipa",
+          "size": 7106333,
+          "minOSVersion": "26.0"
+        }
+      ]
     }
   ],
   "news": []

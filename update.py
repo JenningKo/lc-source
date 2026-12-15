@@ -1,6 +1,6 @@
-import json, urllib.request, zipfile, plistlib, io
+import json, urllib.request, zipfile, plistlib, io, os
 def get(url):
-    req=urllib.request.Request(url,headers={"Accept":"application/vnd.github+json","User-Agent":"lc-source"})
+    req=urllib.request.Request(url,headers={"Accept":"application/vnd.github+json","User-Agent":"lc-source",**({"Authorization":"Bearer "+os.environ["GITHUB_TOKEN"]} if os.environ.get("GITHUB_TOKEN") else {})})
     return urllib.request.urlopen(req).read()
 src=json.load(open("source.json"))
 old={a["bundleIdentifier"]:a for a in src["apps"]}
