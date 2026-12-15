@@ -33,6 +33,22 @@
           "minOSVersion": "17.0"
         }
       ]
+    },
+    {
+      "name": "AirBeep",
+      "bundleIdentifier": "com.linkpass888.airbeep",
+      "developerName": "LinkPass888",
+      "localizedDescription": "AirBeep",
+      "versions": [
+        {
+          "version": "3.0.8",
+          "buildVersion": "27",
+          "date": "2026-12-15",
+          "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa",
+          "size": 255858,
+          "minOSVersion": "26.0"
+        }
+      ]
     }
   ],
   "news": []
