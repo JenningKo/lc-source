@@ -9,6 +9,14 @@
       "localizedDescription": "闲阅 Lereader 阅读器",
       "versions": [
         {
+          "version": "1.1.6",
+          "buildVersion": "18",
+          "date": "2026-12-15",
+          "downloadURL": "https://github.com/desire668/Lereader/releases/download/v1.1.6/Lereader-1.1.6-unsigned.ipa",
+          "size": 20747614,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.1.5",
           "buildVersion": "17",
           "date": "2026-12-14",
@@ -59,7 +67,7 @@
         {
           "version": "0.1.7",
           "buildVersion": "102",
-          "date": "2026-12-15",
+          "date": "2026-12-14",
           "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa",
           "size": 11253583,
           "minOSVersion": "16.0"
@@ -91,7 +99,7 @@
         {
           "version": "0.2.3",
           "buildVersion": "1",
-          "date": "2026-12-15",
+          "date": "2026-12-14",
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa",
           "size": 1597951,
           "minOSVersion": "16.0"
