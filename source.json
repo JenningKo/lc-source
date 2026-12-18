@@ -130,6 +130,14 @@
       "localizedDescription": "GlassForSlabs 直板也要玻璃，为应用开启液态玻璃效果",
       "versions": [
         {
+          "version": "2.1.1",
+          "buildVersion": "22",
+          "date": "2026-12-18",
+          "downloadURL": "https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.1.1/GlassForSlabs_2.1.1.ipa",
+          "size": 7873312,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.1",
           "buildVersion": "21",
           "date": "2026-12-17",
