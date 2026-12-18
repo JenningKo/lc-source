@@ -1,6 +1,7 @@
 {
   "name": "Jenning 源",
   "identifier": "com.jenning.lcsource",
+  "iconURL": "https://raw.githubusercontent.com/JenningKo/lc-source/main/icon.png",
   "apps": [
     {
       "name": "闲阅",
