@@ -9,6 +9,14 @@
       "localizedDescription": "闲阅 Lereader 阅读器",
       "versions": [
         {
+          "version": "1.1.8",
+          "buildVersion": "20",
+          "date": "2026-12-17",
+          "downloadURL": "https://github.com/desire668/Lereader/releases/download/v1.1.8/Lereader-1.1.8-unsigned.ipa",
+          "size": 21202149,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.1.7",
           "buildVersion": "19",
           "date": "2026-12-16",
@@ -127,6 +135,22 @@
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa",
           "size": 1597951,
           "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "直板也要玻璃",
+      "bundleIdentifier": "com.vct.glassforslabs",
+      "developerName": "VincentGan260",
+      "localizedDescription": "GlassForSlabs 直板也要玻璃，为应用开启液态玻璃效果",
+      "versions": [
+        {
+          "version": "2.1",
+          "buildVersion": "21",
+          "date": "2026-12-17",
+          "downloadURL": "https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.1/GlassForSlabs_2.1.ipa",
+          "size": 7861500,
+          "minOSVersion": "26.0"
         }
       ]
     }
