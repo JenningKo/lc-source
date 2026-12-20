@@ -30,11 +30,18 @@ for cfg in json.load(open("apps.json")):
         ver={"version":info["CFBundleShortVersionString"],"buildVersion":str(info.get("CFBundleVersion","")),"date":rel["published_at"][:10],"downloadURL":ipa["browser_download_url"],"size":ipa["size"],"minOSVersion":info.get("MinimumOSVersion","17.0")}
         prev=old.get(info["CFBundleIdentifier"],{}).get("versions",[])
         versions=[ver]+[v for v in prev if v["version"]!=ver["version"]]
-        apps.append({"name":info.get("CFBundleDisplayName") or info.get("CFBundleName"),"bundleIdentifier":info["CFBundleIdentifier"],"developerName":cfg["repo"].split("/")[0],"localizedDescription":cfg.get("description",""),"versions":versions})
+        app={"name":info.get("CFBundleDisplayName") or info.get("CFBundleName"),"bundleIdentifier":info["CFBundleIdentifier"],"developerName":cfg["repo"].split("/")[0],"localizedDescription":cfg.get("description",""),"versions":versions}
+        icon=cfg.get("icon") or old.get(info["CFBundleIdentifier"],{}).get("iconURL")
+        if icon:
+            app["iconURL"]=icon
+        apps.append(app)
     except Exception as e:
         print("FAIL keep old",cfg["repo"],e)
         if cfg["repo"] in old_by_repo:
-            apps.append(old_by_repo[cfg["repo"]])
+            kept=old_by_repo[cfg["repo"]]
+            if cfg.get("icon"):
+                kept["iconURL"]=cfg["icon"]
+            apps.append(kept)
         else:
             raise
 src["iconURL"]="https://raw.githubusercontent.com/JenningKo/lc-source/main/icon.png"

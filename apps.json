@@ -1,26 +1,37 @@
 [
   {
     "repo": "desire668/Lereader",
-    "description": "闲阅 Lereader 阅读器"
+    "description": "闲阅 Lereader 阅读器",
+    "icon": "https://raw.githubusercontent.com/desire668/Lereader/main/docs/screenshots/app-icon.png"
   },
   {
     "repo": "LinkPass888/AirBeep",
-    "description": "AirBeep"
+    "description": "AirBeep",
+    "icon": "https://raw.githubusercontent.com/LinkPass888/AirBeep/main/airbeep/Assets.xcassets/AppIcon.appiconset/icon-light.png"
   },
   {
     "repo": "Wow-CaiCai/Coda",
-    "description": "Coda 音乐播放器"
+    "description": "Coda 音乐播放器",
+    "icon": "https://raw.githubusercontent.com/Wow-CaiCai/Coda/main/docs/assets/icon.png"
   },
   {
     "repo": "Kianuni/Erosion-CN",
-    "description": "Erosion 国行 Apple 智能工具箱"
+    "description": "Erosion 国行 Apple 智能工具箱",
+    "icon": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png"
   },
   {
     "repo": "huami1314/Facet",
-    "description": "Facet 钱包卡面与应用图标"
+    "description": "Facet 钱包卡面与应用图标",
+    "icon": "https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
   },
   {
     "repo": "VincentGan260/GlassForSlabs",
-    "description": "GlassForSlabs 直板也要玻璃，为应用开启液态玻璃效果"
+    "description": "GlassForSlabs 直板也要玻璃，为应用开启液态玻璃效果",
+    "icon": "https://raw.githubusercontent.com/VincentGan260/GlassForSlabs/main/Resources/Assets.xcassets/AppIcon.appiconset/icon-180.png"
+  },
+  {
+    "repo": "Mikasa-san/Samae",
+    "description": "Samae 免越狱美化工具箱：图标主题、壁纸、状态栏、液态玻璃（iOS 26-27.3）",
+    "icon": "https://raw.githubusercontent.com/Mikasa-san/Samae/main/docs/icon-rounded.png"
   }
 ]
