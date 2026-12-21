@@ -10,6 +10,14 @@
       "localizedDescription": "闲阅 Lereader 阅读器",
       "versions": [
         {
+          "version": "1.2.1",
+          "buildVersion": "23",
+          "date": "2026-12-20",
+          "downloadURL": "https://github.com/desire668/Lereader/releases/download/v1.2.1/Lereader-1.2.1-unsigned.ipa",
+          "size": 21487421,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.2.0",
           "buildVersion": "22",
           "date": "2026-12-19",
@@ -118,6 +126,14 @@
       "localizedDescription": "Facet 钱包卡面与应用图标",
       "versions": [
         {
+          "version": "0.2.6",
+          "buildVersion": "1",
+          "date": "2026-12-20",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
+          "size": 2621336,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.2.5",
           "buildVersion": "1",
           "date": "2026-12-16",
@@ -167,6 +183,14 @@
       "developerName": "Mikasa-san",
       "localizedDescription": "Samae 免越狱美化工具箱：图标主题、壁纸、状态栏、液态玻璃（iOS 26-27.3）",
       "versions": [
+        {
+          "version": "2.6.2",
+          "buildVersion": "1",
+          "date": "2026-12-20",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.6.2/Samae-v2.6.2.ipa",
+          "size": 8206274,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "2.6",
           "buildVersion": "1",
