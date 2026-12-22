@@ -217,6 +217,23 @@
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/Mikasa-san/Samae/main/docs/icon-rounded.png"
+    },
+    {
+      "name": "iap2loc",
+      "bundleIdentifier": "io.github.d1ngtalk.iap2loc",
+      "developerName": "D1ngtalk",
+      "localizedDescription": "iap2loc 虚拟定位：单点定位、路径模拟、地图选点、GPX 导入（iOS 16+）",
+      "versions": [
+        {
+          "version": "0.2.4",
+          "buildVersion": "2540.1.49",
+          "date": "2026-12-14",
+          "downloadURL": "https://github.com/D1ngtalk/iap2loc/releases/download/v0.2.4/iap2loc-ios-bundled.ipa",
+          "size": 4484945,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/D1ngtalk/iap2loc/main/ios/iap2loc/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
     }
   ],
   "news": []
