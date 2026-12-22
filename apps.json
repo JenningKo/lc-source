@@ -38,5 +38,10 @@
     "repo": "D1ngtalk/iap2loc",
     "description": "iap2loc 虚拟定位：单点定位、路径模拟、地图选点、GPX 导入（iOS 16+）",
     "icon": "https://raw.githubusercontent.com/D1ngtalk/iap2loc/main/ios/iap2loc/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
+  },
+  {
+    "repo": "ldjx7/multi-agent-account-manager",
+    "description": "叠号 Multi-Agent Account Manager 多智能体账号管理器",
+    "icon": "https://raw.githubusercontent.com/ldjx7/multi-agent-account-manager/main/src-tauri/icons/ios/AppIcon-512@2x.png"
   }
 ]
