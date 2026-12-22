@@ -33,5 +33,10 @@
     "repo": "Mikasa-san/Samae",
     "description": "Samae 免越狱美化工具箱：图标主题、壁纸、状态栏、液态玻璃（iOS 26-27.3）",
     "icon": "https://raw.githubusercontent.com/Mikasa-san/Samae/main/docs/icon-rounded.png"
+  },
+  {
+    "repo": "D1ngtalk/iap2loc",
+    "description": "iap2loc 虚拟定位：单点定位、路径模拟、地图选点、GPX 导入（iOS 16+）",
+    "icon": "https://raw.githubusercontent.com/D1ngtalk/iap2loc/main/ios/iap2loc/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
   }
 ]
