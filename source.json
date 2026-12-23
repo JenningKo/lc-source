@@ -10,6 +10,14 @@
       "localizedDescription": "闲阅 Lereader 阅读器",
       "versions": [
         {
+          "version": "1.2.3",
+          "buildVersion": "25",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/desire668/Lereader/releases/download/v1.2.3/Lereader-1.2.3-unsigned.ipa",
+          "size": 21605759,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.2.2",
           "buildVersion": "24",
           "date": "2026-12-21",
@@ -109,6 +117,14 @@
       "localizedDescription": "Erosion 国行 Apple 智能工具箱",
       "versions": [
         {
+          "version": "1.0.12",
+          "buildVersion": "37",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.12/Erosion_v1.0.12_Bilingual.ipa",
+          "size": 7186804,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.11",
           "buildVersion": "36",
           "date": "2026-12-16",
@@ -167,6 +183,14 @@
       "localizedDescription": "GlassForSlabs 直板也要玻璃，为应用开启液态玻璃效果",
       "versions": [
         {
+          "version": "2.2",
+          "buildVersion": "25",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.2/GlassForSlabs_2.2.ipa",
+          "size": 8179061,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.1.1",
           "buildVersion": "22",
           "date": "2026-12-18",
@@ -191,6 +215,14 @@
       "developerName": "Mikasa-san",
       "localizedDescription": "Samae 免越狱美化工具箱：图标主题、壁纸、状态栏、液态玻璃（iOS 26-27.3）",
       "versions": [
+        {
+          "version": "2.7.1",
+          "buildVersion": "1",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
+          "size": 8638961,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "2.7",
           "buildVersion": "1",
@@ -241,6 +273,14 @@
       "developerName": "ldjx7",
       "localizedDescription": "叠号 Multi-Agent Account Manager 多智能体账号管理器",
       "versions": [
+        {
+          "version": "0.9.13",
+          "buildVersion": "0.9.13",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/ldjx7/multi-agent-account-manager/releases/download/v0.9.13/account-manager-ios-unsigned.ipa",
+          "size": 23833096,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "0.9.12",
           "buildVersion": "0.9.12",
