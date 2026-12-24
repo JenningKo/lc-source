@@ -10,6 +10,14 @@
       "localizedDescription": "闲阅 Lereader 阅读器",
       "versions": [
         {
+          "version": "1.2.4",
+          "buildVersion": "26",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/desire668/Lereader/releases/download/v1.2.4/Lereader-1.2.4-unsigned.ipa",
+          "size": 21634455,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.2.3",
           "buildVersion": "25",
           "date": "2026-12-22",
@@ -116,6 +124,14 @@
       "developerName": "Kianuni",
       "localizedDescription": "Erosion 国行 Apple 智能工具箱",
       "versions": [
+        {
+          "version": "1.0.18",
+          "buildVersion": "43",
+          "date": "2026-12-24",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.18/Erosion_v1.0.18_Bilingual.ipa",
+          "size": 7494644,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "1.0.12",
           "buildVersion": "37",
