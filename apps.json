@@ -48,5 +48,10 @@
     "repo": "huami1314/GestaltX",
     "description": "GestaltX MobileGestalt 编辑器：区域码、机型预设、备份（iOS 26-27.4 Beta）",
     "icon": "https://raw.githubusercontent.com/huami1314/GestaltX/main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
+  },
+  {
+    "repo": "RegramDev/Regram-ios",
+    "description": "Reza Telegram 第三方客户端：端侧广告过滤、防撤回、AI 翻译（iOS 15+）",
+    "icon": "https://reza.vki.im/assets/icon.png"
   }
 ]

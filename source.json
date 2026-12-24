@@ -324,6 +324,23 @@
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/huami1314/GestaltX/main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
+    },
+    {
+      "name": "Reza",
+      "bundleIdentifier": "app.swiftgram.ios",
+      "developerName": "RegramDev",
+      "localizedDescription": "Reza Telegram 第三方客户端：端侧广告过滤、防撤回、AI 翻译（iOS 15+）",
+      "versions": [
+        {
+          "version": "13.5",
+          "buildVersion": "34673",
+          "date": "2026-12-19",
+          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34673/Reza-13.5-b34673.ipa",
+          "size": 133439467,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "iconURL": "https://reza.vki.im/assets/icon.png"
     }
   ],
   "news": []
