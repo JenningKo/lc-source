@@ -10,6 +10,14 @@
       "localizedDescription": "闲阅 Lereader 阅读器",
       "versions": [
         {
+          "version": "1.2.5",
+          "buildVersion": "27",
+          "date": "2026-12-24",
+          "downloadURL": "https://github.com/desire668/Lereader/releases/download/v1.2.5/Lereader-1.2.5-unsigned.ipa",
+          "size": 21650518,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.2.4",
           "buildVersion": "26",
           "date": "2026-12-23",
@@ -124,6 +132,14 @@
       "developerName": "Kianuni",
       "localizedDescription": "Erosion 国行 Apple 智能工具箱",
       "versions": [
+        {
+          "version": "1.0.19",
+          "buildVersion": "44",
+          "date": "2026-12-24",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.19/Erosion_v1.0.19_Bilingual.ipa",
+          "size": 7494917,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "1.0.18",
           "buildVersion": "43",
@@ -289,6 +305,14 @@
       "developerName": "ldjx7",
       "localizedDescription": "叠号 Multi-Agent Account Manager 多智能体账号管理器",
       "versions": [
+        {
+          "version": "0.9.15",
+          "buildVersion": "0.9.15",
+          "date": "2026-12-25",
+          "downloadURL": "https://github.com/ldjx7/multi-agent-account-manager/releases/download/v0.9.15/account-manager-ios-unsigned.ipa",
+          "size": 23864133,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "0.9.13",
           "buildVersion": "0.9.13",
