@@ -10,6 +10,14 @@
       "localizedDescription": "闲阅 Lereader 阅读器",
       "versions": [
         {
+          "version": "1.2.6",
+          "buildVersion": "28",
+          "date": "2026-12-26",
+          "downloadURL": "https://github.com/desire668/Lereader/releases/download/v1.2.6/Lereader-1.2.6-unsigned.ipa",
+          "size": 21685420,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.2.5",
           "buildVersion": "27",
           "date": "2026-12-24",
