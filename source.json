@@ -190,6 +190,14 @@
       "localizedDescription": "Facet 钱包卡面与应用图标",
       "versions": [
         {
+          "version": "0.4.0",
+          "buildVersion": "2",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.0/Facet_0.4.0.ipa",
+          "size": 3953348,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.2.6",
           "buildVersion": "1",
           "date": "2026-12-20",
@@ -321,6 +329,14 @@
       "developerName": "ldjx7",
       "localizedDescription": "叠号 Multi-Agent Account Manager 多智能体账号管理器",
       "versions": [
+        {
+          "version": "0.9.18",
+          "buildVersion": "0.9.18",
+          "date": "2026-12-28",
+          "downloadURL": "https://github.com/ldjx7/multi-agent-account-manager/releases/download/v0.9.18/account-manager-ios-unsigned.ipa",
+          "size": 24192327,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "0.9.17",
           "buildVersion": "0.9.17",
