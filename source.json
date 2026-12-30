@@ -190,6 +190,14 @@
       "localizedDescription": "Facet 钱包卡面与应用图标",
       "versions": [
         {
+          "version": "0.4.5",
+          "buildVersion": "7",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
+          "size": 4176267,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.4.0",
           "buildVersion": "2",
           "date": "2026-12-29",
@@ -231,6 +239,14 @@
       "localizedDescription": "GlassForSlabs 直板也要玻璃，为应用开启液态玻璃效果",
       "versions": [
         {
+          "version": "2.3",
+          "buildVersion": "26",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.3/GlassForSlabs_2.3.ipa",
+          "size": 8333160,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.2",
           "buildVersion": "25",
           "date": "2026-12-23",
@@ -263,6 +279,14 @@
       "developerName": "Mikasa-san",
       "localizedDescription": "Samae 免越狱美化工具箱：图标主题、壁纸、状态栏、液态玻璃（iOS 26-27.3）",
       "versions": [
+        {
+          "version": "3.3",
+          "buildVersion": "17",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.3/Samae_3.3.ipa",
+          "size": 19581879,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "3.1",
           "buildVersion": "8",
@@ -321,6 +345,14 @@
       "localizedDescription": "iap2loc 虚拟定位：单点定位、路径模拟、地图选点、GPX 导入（iOS 16+）",
       "versions": [
         {
+          "version": "0.2.5",
+          "buildVersion": "2555.8.39",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/D1ngtalk/iap2loc/releases/download/v0.2.5/iap2loc-ios-bundled.ipa",
+          "size": 4534295,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.2.4",
           "buildVersion": "2540.1.49",
           "date": "2026-12-14",
@@ -337,6 +369,14 @@
       "developerName": "ldjx7",
       "localizedDescription": "叠号 Multi-Agent Account Manager 多智能体账号管理器",
       "versions": [
+        {
+          "version": "0.9.19",
+          "buildVersion": "0.9.19",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/ldjx7/multi-agent-account-manager/releases/download/v0.9.19/account-manager-ios-unsigned.ipa",
+          "size": 24495735,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "0.9.18",
           "buildVersion": "0.9.18",
@@ -405,10 +445,10 @@
       "versions": [
         {
           "version": "13.5",
-          "buildVersion": "34674",
-          "date": "2026-12-27",
-          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34674/Reza-13.5-b34674.ipa",
-          "size": 133481554,
+          "buildVersion": "34675",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34675/Reza-13.5-b34675.ipa",
+          "size": 133482049,
           "minOSVersion": "15.0"
         }
       ],
