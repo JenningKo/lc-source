@@ -10,6 +10,14 @@
       "localizedDescription": "闲阅 Lereader 阅读器",
       "versions": [
         {
+          "version": "1.2.7",
+          "buildVersion": "29",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/desire668/Lereader/releases/download/v1.2.7/Lereader-1.2.7-unsigned.ipa",
+          "size": 21632207,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.2.6",
           "buildVersion": "28",
           "date": "2026-12-26",
@@ -190,6 +198,14 @@
       "localizedDescription": "Facet 钱包卡面与应用图标",
       "versions": [
         {
+          "version": "0.4.12",
+          "buildVersion": "13",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.12/Facet_0.4.12.ipa",
+          "size": 4251661,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.4.5",
           "buildVersion": "7",
           "date": "2026-12-29",
@@ -279,6 +295,14 @@
       "developerName": "Mikasa-san",
       "localizedDescription": "Samae 免越狱美化工具箱：图标主题、壁纸、状态栏、液态玻璃（iOS 26-27.3）",
       "versions": [
+        {
+          "version": "3.9.1",
+          "buildVersion": "36",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.1/Samae_3.9.1.ipa",
+          "size": 21593961,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "3.3",
           "buildVersion": "17",
@@ -370,6 +394,14 @@
       "localizedDescription": "叠号 Multi-Agent Account Manager 多智能体账号管理器",
       "versions": [
         {
+          "version": "0.10.1",
+          "buildVersion": "0.10.1",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/ldjx7/multi-agent-account-manager/releases/download/v0.10.1/account-manager-ios-unsigned.ipa",
+          "size": 26168834,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.9.19",
           "buildVersion": "0.9.19",
           "date": "2026-12-29",
@@ -445,10 +477,10 @@
       "versions": [
         {
           "version": "13.5",
-          "buildVersion": "34675",
-          "date": "2026-12-29",
-          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34675/Reza-13.5-b34675.ipa",
-          "size": 133482049,
+          "buildVersion": "34676",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34676/Reza-13.5-b34676.ipa",
+          "size": 133481943,
           "minOSVersion": "15.0"
         }
       ],
